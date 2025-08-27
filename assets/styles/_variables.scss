@@ -1,0 +1,39 @@
+// Цвета и брейки
+$color-text: #0D1B2A;
+$color-muted: #7A8594;
+$color-accent: #22B573;
+$color-accent-ghost: rgba(34, 181, 115, .12);
+$color-border: #E6ECF2;
+$color-row: #FAFBFC;
+$color-bg: #ffffff;
+$color-green: #3EB57C;
+
+
+$shadow-soft: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(13,27,42,.06);
+
+$max-content: 1440px;
+$bp-md: 960px;
+$bp-xl: 1440px;
+
+// Шрифты
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('~/assets/fonts/pt-root-ui_regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('~/assets/fonts/pt-root-ui_medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Root UI';
+  src: url('~/assets/fonts/pt-root-ui_bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

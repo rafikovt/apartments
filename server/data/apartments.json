@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "number": "100",
+    "rooms": 4,
+    "area": 85.9,
+    "floor": 9,
+    "floors": 17,
+    "price": 7998648,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 2,
+    "number": "101",
+    "rooms": 2,
+    "area": 49.3,
+    "floor": 4,
+    "floors": 17,
+    "price": 5517314,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 3,
+    "number": "102",
+    "rooms": 4,
+    "area": 116.2,
+    "floor": 3,
+    "floors": 17,
+    "price": 8049270,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 4,
+    "number": "103",
+    "rooms": 3,
+    "area": 61.0,
+    "floor": 3,
+    "floors": 17,
+    "price": 6703825,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 5,
+    "number": "104",
+    "rooms": 2,
+    "area": 58.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5562623,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 6,
+    "number": "105",
+    "rooms": 3,
+    "area": 81.5,
+    "floor": 14,
+    "floors": 17,
+    "price": 6726515,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 7,
+    "number": "106",
+    "rooms": 2,
+    "area": 60.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5599719,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 8,
+    "number": "107",
+    "rooms": 2,
+    "area": 56.1,
+    "floor": 9,
+    "floors": 17,
+    "price": 5622876,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 9,
+    "number": "108",
+    "rooms": 2,
+    "area": 69.0,
+    "floor": 11,
+    "floors": 17,
+    "price": 5622055,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 10,
+    "number": "109",
+    "rooms": 1,
+    "area": 34.5,
+    "floor": 12,
+    "floors": 17,
+    "price": 4133039,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 1,
+    "number": "100",
+    "rooms": 4,
+    "area": 85.9,
+    "floor": 9,
+    "floors": 17,
+    "price": 7998648,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 2,
+    "number": "101",
+    "rooms": 2,
+    "area": 49.3,
+    "floor": 4,
+    "floors": 17,
+    "price": 5517314,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 3,
+    "number": "102",
+    "rooms": 4,
+    "area": 116.2,
+    "floor": 3,
+    "floors": 17,
+    "price": 8049270,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 4,
+    "number": "103",
+    "rooms": 3,
+    "area": 61.0,
+    "floor": 3,
+    "floors": 17,
+    "price": 6703825,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 5,
+    "number": "104",
+    "rooms": 2,
+    "area": 58.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5562623,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 6,
+    "number": "105",
+    "rooms": 3,
+    "area": 81.5,
+    "floor": 14,
+    "floors": 17,
+    "price": 6726515,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 7,
+    "number": "106",
+    "rooms": 2,
+    "area": 60.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5599719,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 8,
+    "number": "107",
+    "rooms": 2,
+    "area": 56.1,
+    "floor": 9,
+    "floors": 17,
+    "price": 5622876,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 9,
+    "number": "108",
+    "rooms": 2,
+    "area": 69.0,
+    "floor": 11,
+    "floors": 17,
+    "price": 5622055,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 10,
+    "number": "109",
+    "rooms": 1,
+    "area": 34.5,
+    "floor": 12,
+    "floors": 17,
+    "price": 4133039,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 1,
+    "number": "100",
+    "rooms": 4,
+    "area": 85.9,
+    "floor": 9,
+    "floors": 17,
+    "price": 7998648,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 2,
+    "number": "101",
+    "rooms": 2,
+    "area": 49.3,
+    "floor": 4,
+    "floors": 17,
+    "price": 5517314,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 3,
+    "number": "102",
+    "rooms": 4,
+    "area": 116.2,
+    "floor": 3,
+    "floors": 17,
+    "price": 8049270,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 4,
+    "number": "103",
+    "rooms": 3,
+    "area": 61.0,
+    "floor": 3,
+    "floors": 17,
+    "price": 6703825,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 5,
+    "number": "104",
+    "rooms": 2,
+    "area": 58.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5562623,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 6,
+    "number": "105",
+    "rooms": 3,
+    "area": 81.5,
+    "floor": 14,
+    "floors": 17,
+    "price": 6726515,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 7,
+    "number": "106",
+    "rooms": 2,
+    "area": 60.1,
+    "floor": 1,
+    "floors": 17,
+    "price": 5599719,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 8,
+    "number": "107",
+    "rooms": 2,
+    "area": 56.1,
+    "floor": 9,
+    "floors": 17,
+    "price": 5622876,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 9,
+    "number": "108",
+    "rooms": 2,
+    "area": 69.0,
+    "floor": 11,
+    "floors": 17,
+    "price": 5622055,
+    "planImage": "/placeholder/plan.png"
+  },
+  {
+    "id": 10,
+    "number": "109",
+    "rooms": 1,
+    "area": 34.5,
+    "floor": 12,
+    "floors": 17,
+    "price": 4133039,
+    "planImage": "/placeholder/plan.png"
+  }
+]
